@@ -15,12 +15,10 @@ Installation & Benchmarking
 
 1. Create and activate a Python environment.
 2. Install the dependencies required by `evaluate.py`.
-3. Run the benchmark evaluation (add `--model MODEL_NAME` to change the vision–language model):
+3. Make sure you have an OpenRouter API key (e.g., saved in `api.key` as used by `evaluate.py`), then run the benchmark evaluation (add `--model MODEL_NAME` to change the vision–language model):
 
    ```bash
-   python evaluate.py \
-     --annotations-json data/[DATASET_NAME]/annotations.json \
-     --image-pth data/[DATASET_NAME]/images/ \
+   python evaluate.py
      --model anthropic/claude-3-5-sonnet-20241022
    ```
 
@@ -31,3 +29,8 @@ VLFit can be used together with VADAR for additional spatial reasoning analysis:
 
 - VADAR repository: https://github.com/damianomarsili/VADAR
 - Install and configure VADAR by following the instructions in that repository before integrating its metrics into `evaluate.py` or downstream analysis scripts.
+
+   ```bash
+      cd VADAR/
+      python evaluate.py --annotations-json data/[DATASET_NAME]/annotations.json --image-pth data/[DATASET_NAME]/images/
+   ```

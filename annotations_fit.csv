@@ -1,0 +1,221 @@
+Image_name,Question,Answer
+AN_1.jpg,Can this bottle completely fit upright in the locker as shown ?,no
+AN_2.jpg,How many more identical weight plates can fit into the above weight horn ?,3
+AN_3.jpg,can the weight plate fit on the grey window ledge ?,no
+AN_4.jpg,can the bottle fit on the grey window ledge?,yes
+AN_5.jpg,can the weight plate fit on the weight horn ?,yes
+AN_6.jpg,Can this bottle completely fit upright in the storage box as shown ?,yes
+AN_7.jpg,can the laptop fit in the locker as shown ?,yes
+AP_01.jpg,Can the left blue box fit inside the right cardboard box?,No
+AP_02.jpg,Can the right box fit inside the left container?,Yes
+AP_03.jpg,Will the tin can fit inside the bowl?,Yes
+AP_04.jpg,Will the paper towel fir inside the garbage bin?,No
+AP_05.jpg,Can the spoon fit inside the glass container?,Yes
+AP_06.jpg,How many such cylinders can cover the surfance of the cabinet?,84
+AP_07.jpg,Can the left container fit inside the bin?,Yes
+AP_08.jpg,Will the cylinder object on the right fit inside the left flask?,No
+AP_09.jpg,How many such black boxes can be placed inside the cardboard?,8
+AP_10.jpg,Can the cereal box fit inside the drawer?,Yes
+AP_11.jpg,Can the earphone case be placed inside the black box?,Yes
+AP_12.jpg,Can the juicer fit inside the box?,Yes
+AP_13.jpg,Can the lotion bottle fit inside the box?,No
+AP_14.jpg,Can the blue box be placed inside the drawer?,Yes
+AP_15.jpg,How many such bottles can be placed on the same shelf?,36
+AP_16.jpg,Can the blue object be placed inside the orange container?,No
+AP_17.jpg,Can the white bowl be safely placed inside the pan?,Yes
+AP_18.jpg,How many onions can cover the pan?,4
+AP_19.jpg,Can the luggage bag be placed inside the cabinet?,No
+AP_20.jpg,Can the bowl on left be kept inside the pan on right?,Yes
+AP_21.jpg,Can the cuboid shaped object on left be placed inside the translucent container on right?,Yes
+AP_22.jpg,Can the cylinder object on right be placed inside the left jar?,No
+AP_23.jpg,Can the glass plate be placed inside the container safely?,No
+AP_24.jpg,Can the fidget spinner fit inside the box?,Yes
+AP_25.jpg,Can the black object be placed inside the cabinet?,Yes
+AP_26.jpg,Can the rectangle box be placed inside the white container?,Yes
+AP_27.jpg,Can the right box fit inside the left container?,Yes
+AP_28.jpg,Can the object on left fit inside the right object?,No
+AP_29.jpg,Can the soap pack be placed inside the white container?,Yes
+AP_30.jpg,Can the spray bottle fir inside the tiffin box?,No
+AP_31.jpg,Can the box on left be placed inside the cardboard box on right?,Yes
+AP_32.jpg,Can the cylinder object on right be placed inside the left jar?,Yes
+AP_33.jpg,Can the tray be placed inside the cardboard box?,Yes
+AP_34.jpg,Is it possible to place the box on right inside the box on left side?,Yes
+AP_35.jpg,Is it possible to fit the yellow box inside the brown box?,Yes
+AP_36.jpg,Can the yellow box on right be placed inside the purple box?,No
+AP_37.jpg,Will the blue box on right fit inside the container?,Yes
+AP_38.jpg,Will the blue box on right fit inside the container?,No
+AP_39.jpg,Can the container on the right fit inside the left orange container?,Yes
+AP_40.jpg,Can the shoes fit inside the boxes?,Yes
+AP_41.jpg,Can the blue carboard box be completely placed inside the white container?,No
+AP_42.jpg,Can the transparent container fit inside the cardboard box?,No
+AP_43.jpg,Is it possible to fit the container on right completely inside the container on left?,Yes
+AP_44.jpg,"Can the cardboard box be placed inside the shelf completely, without any portion left outside?",No
+AP_45.jpg,Can the blue box fit inside the container?,No
+AP_46.jpg,Can the cylinder object on left be placed inside the container on right?,Yes
+AP_47.jpg,Can the hanger fit inside the cardboard box?,Yes
+AP_48.jpg,Can the cylinder object on the bottom fit inside the blue container?,Yes
+AP_49.jpg,Can the tissue box fit inside the container?,No
+AP_50.jpg,Can the blue box fit inside the transparent conatiner?,Yes
+AP_51.jpg,Can the cylinder object on right go through the hollow cylinder on left?,No
+AP_52.jpg,Can the tube on right be placed inside the box on left?,No
+AP_53.jpg,Can the black cylinder object fit inside the hollow cylinder on left?,Yes
+AP_54.jpg,How many cylinder objects present on left can be placed on the tray?,20
+AP_55.jpg,How many cylinder objects present on left can be placed on the tray?,12
+AP_56.jpg,Can the object on right go through the hollow cylinder on left?,No
+AP_57.jpg,Can the green box fit inside the box on left?,No
+AP_58.jpg,Can the green cylinder object fit inside the hollow cylinder on right?,Yes
+AP_59.jpg,Can the object on right fit inside the box on left?,No
+AP_60.jpg,Can the object at bottom fit inside the transparent object?,Yes
+AP_61.jpg,Can the sphere on right be placed inside the box?,No
+AP_62.jpg,Can the black cylinder object fit inside the hollow cylinder on left?,No
+AP_63.jpg,Can the object on right fit inside the box on left?,Yes
+AP_64.jpg,Will the black cylinder object fit inside the box on left?,Yes
+AP_65.jpg,Can the grey object on right be placed inside the hollow cylinder on left?,No
+AP_66.jpg,Can the blue box fit inside the red box?,Yes
+AP_67.jpg,Can the purple carton fir inside the cardboard box?,No
+AP_68.jpg,Can the black cylinder object fit inside the cuboid container?,No
+AP_69.jpg,Can the sphere be completely placed inside the reg mug?,No
+AP_70.jpg,Is it possible to place the red box completely inside the cardboard box?,Yes
+AP_71.jpg,Will the box on left fit inside the box on right?,No
+AP_72.jpg,Is it possible to place the cardboard box inside the container on left?,No
+AP_73.jpg,Will the blue object on right fit inside the transparent container?,Yes
+AP_74.jpg,Can the tube be placed inside the box?,No
+AP_75.jpg,Is it possible to fit black cylinder object inside the tiffin box?,No
+AT_01.jpg,Will the box fit in the blue trash?,No
+AT_02.jpg,How many cans can we fit in the box?,10
+AT_03.jpg,How many brown balls can we fit in the bowl?,4
+AT_04.jpg,Can the white container fit in the bowl?,Yes
+AT_05.jpg,Can this book perfectly fit in the corner of the shelf?,Yes
+AT_06.jpg,Can this box fit in the drawer?,No
+AT_07.jpg,Can the black luggage bag fit in the blue luggage bag?,Yes
+AT_08.jpg,How many red cubes can fit in the luggage bag?,3
+AT_09.jpg,Can the box pass through the door?,Yes
+AT_10.jpg,How many more same boxes fillup the shelf?,3
+AT_11.jpg,How many mini bowls can this box hold?,6
+AT_12.jpg,How many cans can we fit in the box?,12
+AT_13.jpg,Can this milk box go in the trash through hole?,No
+AT_14.jpg,how many Kitchen towels rolls can the shelf hold on its width,2
+AT_15.jpg,Can this perfume bottle fit in the box?,Yes
+AT_16.jpg,can the laptop go in the drawer?,Yes
+AT_17.jpg,Can the bottle fit in the box?,No
+AT_18.jpg,Can the chair pass through the door?,Yes
+AT_19.jpg,Can the luggage bag fit in below the table?,Yes
+AT_20.jpg,Can the laptop fit in the luggage bag?,Yes
+AT_21.jpg,Can the mop fit in the box?,No
+AT_22.jpg,Can the gatarode bottle fit in the mug?,Yes
+AT_23.jpg,Can the perfume bottle fit in the box?,No
+AT_24.jpg,Is there ample space for mirror to fit in the empty space?,Yes
+AT_25.jpg,Can the monitor fit in on the desk?,Yes
+HS_01.jpg,How many of the left boxes can be placed on top of the right box without going beyond its surface area?,2
+HS_02.jpg,Can the bottle fit inside the box?,Yes
+HS_03.jpg,Can the comb fit inside the box?,No
+HS_04.jpg,Can the right object fit inside the box?,Yes
+HS_05.jpg,How many left objects in the same orientation can be placed on top of the right box without exceeding its surface area?,6
+HS_06.jpg,Can the iPad fit inside the bag?,Yes
+HS_07.jpg,Can the tube pass through the opening of the jar?,Yes
+HS_08.jpg,Can the right object fit on the top surface of the left object without exceeding its surface area?,Yes
+HS_09.jpg,Can the keyboard fit on the mat without exceeding its surface area?,Yes
+HS_10.jpg,How many smaller bottles can be placed on the top surface of the big bottle without exceeding its surface area?,2
+HS_11.jpg,Can the jar fit on the top surface of the box without exceeding its surface area?,Yes
+HS_12.jpg,Can the right box fit on the top surface of the left box without exceeding the left box’s surface area?,No
+HS_13.jpg,Can the can fit inside the box?,Yes
+HS_14.jpg,Can the perfume fit inside the box?,No
+HS_15.jpg,How many cans can fit inside the box?,4
+HS_16.jpg,Can the left bottle fit on the top surface of the right bottle without exceeding its surface area?,Yes
+HS_17.jpg,How many such bottles can be placed on the top surface of the box?,3
+HS_18.jpg,Can the bottle fit inside the box?,No
+HS_19.jpg,Can the box fit on the top surface of the iPad without exceeding its surface area?,Yes
+HS_20.jpg,Can the upper object fit on the top surface of the lower object without exceeding its surface area?,Yes
+AP_76.jpg,Can the cylinder object on right fit inside the blue bottle?,Yes
+AP_77.jpg,Can the red box be completely placed inside the container?,Yes
+AP_78.jpg,Can the purple object on right be placed inside the transparent container?,No
+AP_79.jpg,Can the blue tiffing box fit inside the container on left?,Yes
+AP_80.jpg,Can the white carton fit inside the container?,Yes
+AP_81.jpg,Can the pink tiffin fit inside the blue tiffin completely?,No
+AP_82.jpg,Can the cardboard box on right be completely placed inside the transparent container without any portion remaining outside?,Yes
+AP_83.jpg,How many white spheres in bottom can be placed inside the cardboard box?,6
+AP_84.jpg,Can the white sphere on right be completely placed inside the container on left without any portion remaining outside?,No
+AP_85.jpg,Can the box on left be placed inside the cardboard box on right?,No
+AP_86.jpg,Can the blue box be placed inside the drawer?,Yes
+AP_87.jpg,Can the tissue box fit inside the container on the left?,No
+AP_88.jpg,"Is it possible to place the black box on the right side, inside the transparent container on the left side?",No
+AP_89.jpg,Can the cylinder bottle on right be placed inside the hollow gap inside the paper roll?,Yes
+AP_90.jpg,Can the brown cookie packet fir inside the transparent container in front?,No
+AP_91.jpg,Is it possible to fit the sanitizer bottle inside the orange container?,Yes
+AP_92.jpg,How many such pink tiffin boxes be placed inside the container?,6
+AP_93.jpg,How many blue containers can be placed inside the transparent container?,4
+AP_94.jpg,Can the object on left fit inside the right object?,Yes
+AP_95.jpg,How many orange object on the right be placed inside the transparent container?,24
+AP_96.jpg,Can the red box be placed inside the transparent container?,No
+AP_97.jpg,Can the transparent object kept behind the transparent container fit inside the transparent container?,No
+AP_98.jpg,How many objects with green lid can be placed on the tray without any portion remaining outside?,6
+AP_99.jpg,Can the green object on right fit inside the container?,Yes
+AP_100.jpg,How many white spheres can be placed inside the cardboard box?,5
+AP_101.jpg,How many such cylindrical paper rolls be placed inside the box?,0
+AP_102.jpg,Can the box on left be placed inside the cardboard box on right?,Yes
+AP_103.jpg,How many black cylinder objects can be plced inside the cardboard box without any portion of the object remaining outise?,3
+AP_104.jpg,Can the object on right be placed inside the orange container?,Yes
+AP_105.jpg,Can the red object on the right fit inside the cylinder on left without changing orientation?,No
+AP_106.jpg,Can the tube on right be placed inside the box on left?,Yes
+AP_107.jpg,Can the white box on the right be placed inside the container?,Yes
+AP_108.jpg,Can the black bag be placed inside the container?,No
+AP_109.jpg,Can the object on left fit inside the right object?,Yes
+AP_110.jpg,Can the orange object be placed inside the blue tiffin box completely?,No
+AP_111.jpg,Is it possible to completely fit the mouse inside the black box?,No
+AP_112.jpg,How many cylinder objects present on left can be placed inside the vertical cardboard box?,2
+AP_113.jpg,Can the red object on the right fit inside the red mug on left?,Yes
+AP_114.jpg,Can the white bottle fit inside the orange container?,No
+AP_115.jpg,Is it possible to fit the bottle inside the hollow cylinder of paper towel?,Yes
+AP_116.jpg,Can the steel vessel fit inside the glass container?,Yes
+AP_117.jpg,Is it possible to place the plate inside the container without any portion of the object remaining outise?,Yes
+AP_118.jpg,Is it possible to place the plate inside the container without any portion of the object remaining outise?,Yes
+AP_119.jpg,Can the cuboid shaped object on left be placed inside the glass cup on right?,Yes
+AP_120.jpg,Can the plate fit inside the container?,Yes
+AP_121.jpg,Can the steel instrument on right fit inside the glass container?,Yes
+AP_122.jpg,Can the green cylinder object right be placed inside the glass container completely?,No
+AP_123.jpg,Can the plate fit inside the container?,No
+AP_124.jpg,Can the bag fir inside the blue cardboard box?,Yes
+AP_125.jpg,Is it possible to fit the black container at the bottom inside the grey container?,Yes
+AP_126.jpg,Is it possible to place the cylinderical object on right with black lid inside the cylinderical object on left with brown lid?,Yes
+AP_127.jpg,Can the object on right with green lid be placed inside the cylinderical object on left with brown lid?,No
+AP_128.jpg,Is it possible to fit the white object at the bottom inside the grey container?,Yes
+AP_129.jpg,Can the silver laptop fit inside the cardboad box?,Yes
+AP_130.jpg,Can the container on right with blue lid fit inside the cup on left?,No
+AP_131.jpg,Can the cylinder object on the left of paper towel fit inside the hollow cylinder of paper towel?,No
+AP_132.jpg,Is it possible to fit the white object at the bottom inside the grey container?,No
+AP_133.jpg,Can the blue box fit inside the cylinder jar on left?,No
+AT_26.jpg,Will this toothbrush fit in the box without the brush head?,Yes
+AT_27.jpg,Will the red coffee cup stack inside the stack of cups?,Yes
+AT_28.jpg,Will the card fit in the wallet?,Yes
+AT_29.jpg,How many boxes of same dimension can be fit in the drawer?,4
+AT_30.jpg,Can this laptop fit in the box?,No
+AT_31.jpg,Can the wallet fit in the black box?,Yes
+AT_32.jpg,Will the liquid bottle fit in the box?,No
+AT_33.jpg,Can the small white box fit in the large white box?,yes
+AT_34.jpg,How many bottles can the box hold?,12
+AT_35.jpg,Will the screen protector fit on the screen of laptop?,no
+AT_36.jpg,Can the first aid box fit in drawer?,yes
+AT_37.jpg,Can this card fit in the box?,yes
+AT_38.jpg,can this pen fit perfectly in the box?,yes
+AT_39.jpg,Can this tablet fit in the box?,Yes
+AT_40.jpg,Can this tablet fit in the cover perfectly?,yes
+HS_21.jpg,Can the cattle fit on the top surface of the box without going beyond its surface area?,Yes
+HS_22.jpg,Can the right box fit on the top surface of the left box without going beyond its surface area?,Yes
+HS_23.jpg,Can the right box fit on the top surface of the weighing scale without going beyond its surface area?,Yes
+HS_24.jpg,Can the left box fit on the top surface of the right box without going beyond its surface area?,Yes
+HS_25.jpg,Can the right bottle be kept upright in the box?,Yes
+HS_26.jpg,Can the glass accommodate all the water from the bottle?,Yes
+HS_27.jpg,Can the right box fit on the top surface of the left box without going beyond its surface area?,No
+HS_28.jpg,How many right boxes can fit on the top surface area of the left box without going beyond its surface area?,2
+HS_29.jpg,Can the left box fit on the top surface of the right box without going beyond its surface area?,No
+HS_30.jpg,How many bottles can be kept on the top surface area of the left box without going beyond its surface area?,2
+HS_31.jpg,Can the crocs fit on the top surface of the weighing scale without going beyond its surface area?,Yes
+HS_32.jpg,How many small red boxes can be kept inside the big box?,12
+HS_33.jpg,Can the bottle fit into the box?,No
+HS_34.jpg,How many noodle cups can be kept in the box?,6
+HS_35.jpg,Can the right bottle fit inside the left bottle?,Yes
+HS_36.jpg,Can the bottle be kept on the top surface area of the weighing scale without going beyond its surface area?,Yes
+HS_37.jpg,How many small boxes can be kept on the top surface of the big box without going beyond its surface area?,2
+HS_38.jpg,Can the tube pass through the opening of the bottle?,Yes
+HS_39.jpg,Can the vase fit on the top surface of the noodle cup?,Yes
+HS_40.jpg,Can the vase fit on the top surface of the bottle?,No

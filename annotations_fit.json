@@ -1,0 +1,1764 @@
+{
+    "questions": [
+        {
+            "image_index": "AN_1.jpg",
+            "question_index": 0,
+            "image_filename": "AN_1.jpg",
+            "question": "Can this bottle completely fit upright in the locker as shown ?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AN_2.jpg",
+            "question_index": 1,
+            "image_filename": "AN_2.jpg",
+            "question": "How many more identical weight plates can fit into the above weight horn ?",
+            "answer": 3.0,
+            "answer_type": "float"
+        },
+        {
+            "image_index": "AN_3.jpg",
+            "question_index": 2,
+            "image_filename": "AN_3.jpg",
+            "question": "can the weight plate fit on the grey window ledge ?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AN_4.jpg",
+            "question_index": 3,
+            "image_filename": "AN_4.jpg",
+            "question": "can the bottle fit on the grey window ledge?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AN_5.jpg",
+            "question_index": 4,
+            "image_filename": "AN_5.jpg",
+            "question": "can the weight plate fit on the weight horn ?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AN_6.jpg",
+            "question_index": 5,
+            "image_filename": "AN_6.jpg",
+            "question": "Can this bottle completely fit upright in the storage box as shown ?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AN_7.jpg",
+            "question_index": 6,
+            "image_filename": "AN_7.jpg",
+            "question": "can the laptop fit in the locker as shown ?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_01.jpg",
+            "question_index": 7,
+            "image_filename": "AP_01.jpg",
+            "question": "Can the left blue box fit inside the right cardboard box?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_02.jpg",
+            "question_index": 8,
+            "image_filename": "AP_02.jpg",
+            "question": "Can the right box fit inside the left container?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_03.jpg",
+            "question_index": 9,
+            "image_filename": "AP_03.jpg",
+            "question": "Will the tin can fit inside the bowl?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_04.jpg",
+            "question_index": 10,
+            "image_filename": "AP_04.jpg",
+            "question": "Will the paper towel fir inside the garbage bin?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_05.jpg",
+            "question_index": 11,
+            "image_filename": "AP_05.jpg",
+            "question": "Can the spoon fit inside the glass container?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_06.jpg",
+            "question_index": 12,
+            "image_filename": "AP_06.jpg",
+            "question": "How many such cylinders can cover the surfance of the cabinet?",
+            "answer": 84.0,
+            "answer_type": "float"
+        },
+        {
+            "image_index": "AP_07.jpg",
+            "question_index": 13,
+            "image_filename": "AP_07.jpg",
+            "question": "Can the left container fit inside the bin?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_08.jpg",
+            "question_index": 14,
+            "image_filename": "AP_08.jpg",
+            "question": "Will the cylinder object on the right fit inside the left flask?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_09.jpg",
+            "question_index": 15,
+            "image_filename": "AP_09.jpg",
+            "question": "How many such black boxes can be placed inside the cardboard?",
+            "answer": 8.0,
+            "answer_type": "float"
+        },
+        {
+            "image_index": "AP_10.jpg",
+            "question_index": 16,
+            "image_filename": "AP_10.jpg",
+            "question": "Can the cereal box fit inside the drawer?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_11.jpg",
+            "question_index": 17,
+            "image_filename": "AP_11.jpg",
+            "question": "Can the earphone case be placed inside the black box?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_12.jpg",
+            "question_index": 18,
+            "image_filename": "AP_12.jpg",
+            "question": "Can the juicer fit inside the box?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_13.jpg",
+            "question_index": 19,
+            "image_filename": "AP_13.jpg",
+            "question": "Can the lotion bottle fit inside the box?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_14.jpg",
+            "question_index": 20,
+            "image_filename": "AP_14.jpg",
+            "question": "Can the blue box be placed inside the drawer?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_15.jpg",
+            "question_index": 21,
+            "image_filename": "AP_15.jpg",
+            "question": "How many such bottles can be placed on the same shelf?",
+            "answer": 36.0,
+            "answer_type": "float"
+        },
+        {
+            "image_index": "AP_16.jpg",
+            "question_index": 22,
+            "image_filename": "AP_16.jpg",
+            "question": "Can the blue object be placed inside the orange container?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_17.jpg",
+            "question_index": 23,
+            "image_filename": "AP_17.jpg",
+            "question": "Can the white bowl be safely placed inside the pan?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_18.jpg",
+            "question_index": 24,
+            "image_filename": "AP_18.jpg",
+            "question": "How many onions can cover the pan?",
+            "answer": 4.0,
+            "answer_type": "float"
+        },
+        {
+            "image_index": "AP_19.jpg",
+            "question_index": 25,
+            "image_filename": "AP_19.jpg",
+            "question": "Can the luggage bag be placed inside the cabinet?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_20.jpg",
+            "question_index": 26,
+            "image_filename": "AP_20.jpg",
+            "question": "Can the bowl on left be kept inside the pan on right?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_21.jpg",
+            "question_index": 27,
+            "image_filename": "AP_21.jpg",
+            "question": "Can the cuboid shaped object on left be placed inside the translucent container on right?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_22.jpg",
+            "question_index": 28,
+            "image_filename": "AP_22.jpg",
+            "question": "Can the cylinder object on right be placed inside the left jar?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_23.jpg",
+            "question_index": 29,
+            "image_filename": "AP_23.jpg",
+            "question": "Can the glass plate be placed inside the container safely?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_24.jpg",
+            "question_index": 30,
+            "image_filename": "AP_24.jpg",
+            "question": "Can the fidget spinner fit inside the box?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_25.jpg",
+            "question_index": 31,
+            "image_filename": "AP_25.jpg",
+            "question": "Can the black object be placed inside the cabinet?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_26.jpg",
+            "question_index": 32,
+            "image_filename": "AP_26.jpg",
+            "question": "Can the rectangle box be placed inside the white container?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_27.jpg",
+            "question_index": 33,
+            "image_filename": "AP_27.jpg",
+            "question": "Can the right box fit inside the left container?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_28.jpg",
+            "question_index": 34,
+            "image_filename": "AP_28.jpg",
+            "question": "Can the object on left fit inside the right object?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_29.jpg",
+            "question_index": 35,
+            "image_filename": "AP_29.jpg",
+            "question": "Can the soap pack be placed inside the white container?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_30.jpg",
+            "question_index": 36,
+            "image_filename": "AP_30.jpg",
+            "question": "Can the spray bottle fir inside the tiffin box?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_31.jpg",
+            "question_index": 37,
+            "image_filename": "AP_31.jpg",
+            "question": "Can the box on left be placed inside the cardboard box on right?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_32.jpg",
+            "question_index": 38,
+            "image_filename": "AP_32.jpg",
+            "question": "Can the cylinder object on right be placed inside the left jar?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_33.jpg",
+            "question_index": 39,
+            "image_filename": "AP_33.jpg",
+            "question": "Can the tray be placed inside the cardboard box?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_34.jpg",
+            "question_index": 40,
+            "image_filename": "AP_34.jpg",
+            "question": "Is it possible to place the box on right inside the box on left side?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_35.jpg",
+            "question_index": 41,
+            "image_filename": "AP_35.jpg",
+            "question": "Is it possible to fit the yellow box inside the brown box?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_36.jpg",
+            "question_index": 42,
+            "image_filename": "AP_36.jpg",
+            "question": "Can the yellow box on right be placed inside the purple box?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_37.jpg",
+            "question_index": 43,
+            "image_filename": "AP_37.jpg",
+            "question": "Will the blue box on right fit inside the container?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_38.jpg",
+            "question_index": 44,
+            "image_filename": "AP_38.jpg",
+            "question": "Will the blue box on right fit inside the container?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_39.jpg",
+            "question_index": 45,
+            "image_filename": "AP_39.jpg",
+            "question": "Can the container on the right fit inside the left orange container?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_40.jpg",
+            "question_index": 46,
+            "image_filename": "AP_40.jpg",
+            "question": "Can the shoes fit inside the boxes?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_41.jpg",
+            "question_index": 47,
+            "image_filename": "AP_41.jpg",
+            "question": "Can the blue carboard box be completely placed inside the white container?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_42.jpg",
+            "question_index": 48,
+            "image_filename": "AP_42.jpg",
+            "question": "Can the transparent container fit inside the cardboard box?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_43.jpg",
+            "question_index": 49,
+            "image_filename": "AP_43.jpg",
+            "question": "Is it possible to fit the container on right completely inside the container on left?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_44.jpg",
+            "question_index": 50,
+            "image_filename": "AP_44.jpg",
+            "question": "Can the cardboard box be placed inside the shelf completely, without any portion left outside?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_45.jpg",
+            "question_index": 51,
+            "image_filename": "AP_45.jpg",
+            "question": "Can the blue box fit inside the container?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_46.jpg",
+            "question_index": 52,
+            "image_filename": "AP_46.jpg",
+            "question": "Can the cylinder object on left be placed inside the container on right?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_47.jpg",
+            "question_index": 53,
+            "image_filename": "AP_47.jpg",
+            "question": "Can the hanger fit inside the cardboard box?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_48.jpg",
+            "question_index": 54,
+            "image_filename": "AP_48.jpg",
+            "question": "Can the cylinder object on the bottom fit inside the blue container?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_49.jpg",
+            "question_index": 55,
+            "image_filename": "AP_49.jpg",
+            "question": "Can the tissue box fit inside the container?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_50.jpg",
+            "question_index": 56,
+            "image_filename": "AP_50.jpg",
+            "question": "Can the blue box fit inside the transparent conatiner?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_51.jpg",
+            "question_index": 57,
+            "image_filename": "AP_51.jpg",
+            "question": "Can the cylinder object on right go through the hollow cylinder on left?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_52.jpg",
+            "question_index": 58,
+            "image_filename": "AP_52.jpg",
+            "question": "Can the tube on right be placed inside the box on left?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_53.jpg",
+            "question_index": 59,
+            "image_filename": "AP_53.jpg",
+            "question": "Can the black cylinder object fit inside the hollow cylinder on left?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_54.jpg",
+            "question_index": 60,
+            "image_filename": "AP_54.jpg",
+            "question": "How many cylinder objects present on left can be placed on the tray?",
+            "answer": 20.0,
+            "answer_type": "float"
+        },
+        {
+            "image_index": "AP_55.jpg",
+            "question_index": 61,
+            "image_filename": "AP_55.jpg",
+            "question": "How many cylinder objects present on left can be placed on the tray?",
+            "answer": 12.0,
+            "answer_type": "float"
+        },
+        {
+            "image_index": "AP_56.jpg",
+            "question_index": 62,
+            "image_filename": "AP_56.jpg",
+            "question": "Can the object on right go through the hollow cylinder on left?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_57.jpg",
+            "question_index": 63,
+            "image_filename": "AP_57.jpg",
+            "question": "Can the green box fit inside the box on left?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_58.jpg",
+            "question_index": 64,
+            "image_filename": "AP_58.jpg",
+            "question": "Can the green cylinder object fit inside the hollow cylinder on right?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_59.jpg",
+            "question_index": 65,
+            "image_filename": "AP_59.jpg",
+            "question": "Can the object on right fit inside the box on left?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_60.jpg",
+            "question_index": 66,
+            "image_filename": "AP_60.jpg",
+            "question": "Can the object at bottom fit inside the transparent object?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_61.jpg",
+            "question_index": 67,
+            "image_filename": "AP_61.jpg",
+            "question": "Can the sphere on right be placed inside the box?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_62.jpg",
+            "question_index": 68,
+            "image_filename": "AP_62.jpg",
+            "question": "Can the black cylinder object fit inside the hollow cylinder on left?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_63.jpg",
+            "question_index": 69,
+            "image_filename": "AP_63.jpg",
+            "question": "Can the object on right fit inside the box on left?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_64.jpg",
+            "question_index": 70,
+            "image_filename": "AP_64.jpg",
+            "question": "Will the black cylinder object fit inside the box on left?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_65.jpg",
+            "question_index": 71,
+            "image_filename": "AP_65.jpg",
+            "question": "Can the grey object on right be placed inside the hollow cylinder on left?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_66.jpg",
+            "question_index": 72,
+            "image_filename": "AP_66.jpg",
+            "question": "Can the blue box fit inside the red box?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_67.jpg",
+            "question_index": 73,
+            "image_filename": "AP_67.jpg",
+            "question": "Can the purple carton fir inside the cardboard box?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_68.jpg",
+            "question_index": 74,
+            "image_filename": "AP_68.jpg",
+            "question": "Can the black cylinder object fit inside the cuboid container?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_69.jpg",
+            "question_index": 75,
+            "image_filename": "AP_69.jpg",
+            "question": "Can the sphere be completely placed inside the reg mug?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_70.jpg",
+            "question_index": 76,
+            "image_filename": "AP_70.jpg",
+            "question": "Is it possible to place the red box completely inside the cardboard box?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_71.jpg",
+            "question_index": 77,
+            "image_filename": "AP_71.jpg",
+            "question": "Will the box on left fit inside the box on right?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_72.jpg",
+            "question_index": 78,
+            "image_filename": "AP_72.jpg",
+            "question": "Is it possible to place the cardboard box inside the container on left?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_73.jpg",
+            "question_index": 79,
+            "image_filename": "AP_73.jpg",
+            "question": "Will the blue object on right fit inside the transparent container?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_74.jpg",
+            "question_index": 80,
+            "image_filename": "AP_74.jpg",
+            "question": "Can the tube be placed inside the box?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_75.jpg",
+            "question_index": 81,
+            "image_filename": "AP_75.jpg",
+            "question": "Is it possible to fit black cylinder object inside the tiffin box?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AT_01.jpg",
+            "question_index": 82,
+            "image_filename": "AT_01.jpg",
+            "question": "Will the box fit in the blue trash?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AT_02.jpg",
+            "question_index": 83,
+            "image_filename": "AT_02.jpg",
+            "question": "How many cans can we fit in the box?",
+            "answer": 10.0,
+            "answer_type": "float"
+        },
+        {
+            "image_index": "AT_03.jpg",
+            "question_index": 84,
+            "image_filename": "AT_03.jpg",
+            "question": "How many brown balls can we fit in the bowl?",
+            "answer": 4.0,
+            "answer_type": "float"
+        },
+        {
+            "image_index": "AT_04.jpg",
+            "question_index": 85,
+            "image_filename": "AT_04.jpg",
+            "question": "Can the white container fit in the bowl?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AT_05.jpg",
+            "question_index": 86,
+            "image_filename": "AT_05.jpg",
+            "question": "Can this book perfectly fit in the corner of the shelf?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AT_06.jpg",
+            "question_index": 87,
+            "image_filename": "AT_06.jpg",
+            "question": "Can this box fit in the drawer?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AT_07.jpg",
+            "question_index": 88,
+            "image_filename": "AT_07.jpg",
+            "question": "Can the black luggage bag fit in the blue luggage bag?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AT_08.jpg",
+            "question_index": 89,
+            "image_filename": "AT_08.jpg",
+            "question": "How many red cubes can fit in the luggage bag?",
+            "answer": 3.0,
+            "answer_type": "float"
+        },
+        {
+            "image_index": "AT_09.jpg",
+            "question_index": 90,
+            "image_filename": "AT_09.jpg",
+            "question": "Can the box pass through the door?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AT_10.jpg",
+            "question_index": 91,
+            "image_filename": "AT_10.jpg",
+            "question": "How many more same boxes fillup the shelf?",
+            "answer": 3.0,
+            "answer_type": "float"
+        },
+        {
+            "image_index": "AT_11.jpg",
+            "question_index": 92,
+            "image_filename": "AT_11.jpg",
+            "question": "How many mini bowls can this box hold?",
+            "answer": 6.0,
+            "answer_type": "float"
+        },
+        {
+            "image_index": "AT_12.jpg",
+            "question_index": 93,
+            "image_filename": "AT_12.jpg",
+            "question": "How many cans can we fit in the box?",
+            "answer": 12.0,
+            "answer_type": "float"
+        },
+        {
+            "image_index": "AT_13.jpg",
+            "question_index": 94,
+            "image_filename": "AT_13.jpg",
+            "question": "Can this milk box go in the trash through hole?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AT_14.jpg",
+            "question_index": 95,
+            "image_filename": "AT_14.jpg",
+            "question": "how many Kitchen towels rolls can the shelf hold on its width",
+            "answer": 2.0,
+            "answer_type": "float"
+        },
+        {
+            "image_index": "AT_15.jpg",
+            "question_index": 96,
+            "image_filename": "AT_15.jpg",
+            "question": "Can this perfume bottle fit in the box?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AT_16.jpg",
+            "question_index": 97,
+            "image_filename": "AT_16.jpg",
+            "question": "can the laptop go in the drawer?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AT_17.jpg",
+            "question_index": 98,
+            "image_filename": "AT_17.jpg",
+            "question": "Can the bottle fit in the box?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AT_18.jpg",
+            "question_index": 99,
+            "image_filename": "AT_18.jpg",
+            "question": "Can the chair pass through the door?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AT_19.jpg",
+            "question_index": 100,
+            "image_filename": "AT_19.jpg",
+            "question": "Can the luggage bag fit in below the table?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AT_20.jpg",
+            "question_index": 101,
+            "image_filename": "AT_20.jpg",
+            "question": "Can the laptop fit in the luggage bag?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AT_21.jpg",
+            "question_index": 102,
+            "image_filename": "AT_21.jpg",
+            "question": "Can the mop fit in the box?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AT_22.jpg",
+            "question_index": 103,
+            "image_filename": "AT_22.jpg",
+            "question": "Can the gatarode bottle fit in the mug?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AT_23.jpg",
+            "question_index": 104,
+            "image_filename": "AT_23.jpg",
+            "question": "Can the perfume bottle fit in the box?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AT_24.jpg",
+            "question_index": 105,
+            "image_filename": "AT_24.jpg",
+            "question": "Is there ample space for mirror to fit in the empty space?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AT_25.jpg",
+            "question_index": 106,
+            "image_filename": "AT_25.jpg",
+            "question": "Can the monitor fit in on the desk?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "HS_01.jpg",
+            "question_index": 107,
+            "image_filename": "HS_01.jpg",
+            "question": "How many of the left boxes can be placed on top of the right box without going beyond its surface area?",
+            "answer": 2.0,
+            "answer_type": "float"
+        },
+        {
+            "image_index": "HS_02.jpg",
+            "question_index": 108,
+            "image_filename": "HS_02.jpg",
+            "question": "Can the bottle fit inside the box?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "HS_03.jpg",
+            "question_index": 109,
+            "image_filename": "HS_03.jpg",
+            "question": "Can the comb fit inside the box?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "HS_04.jpg",
+            "question_index": 110,
+            "image_filename": "HS_04.jpg",
+            "question": "Can the right object fit inside the box?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "HS_05.jpg",
+            "question_index": 111,
+            "image_filename": "HS_05.jpg",
+            "question": "How many left objects in the same orientation can be placed on top of the right box without exceeding its surface area?",
+            "answer": 6.0,
+            "answer_type": "float"
+        },
+        {
+            "image_index": "HS_06.jpg",
+            "question_index": 112,
+            "image_filename": "HS_06.jpg",
+            "question": "Can the iPad fit inside the bag?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "HS_07.jpg",
+            "question_index": 113,
+            "image_filename": "HS_07.jpg",
+            "question": "Can the tube pass through the opening of the jar?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "HS_08.jpg",
+            "question_index": 114,
+            "image_filename": "HS_08.jpg",
+            "question": "Can the right object fit on the top surface of the left object without exceeding its surface area?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "HS_09.jpg",
+            "question_index": 115,
+            "image_filename": "HS_09.jpg",
+            "question": "Can the keyboard fit on the mat without exceeding its surface area?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "HS_10.jpg",
+            "question_index": 116,
+            "image_filename": "HS_10.jpg",
+            "question": "How many smaller bottles can be placed on the top surface of the big bottle without exceeding its surface area?",
+            "answer": 2.0,
+            "answer_type": "float"
+        },
+        {
+            "image_index": "HS_11.jpg",
+            "question_index": 117,
+            "image_filename": "HS_11.jpg",
+            "question": "Can the jar fit on the top surface of the box without exceeding its surface area?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "HS_12.jpg",
+            "question_index": 118,
+            "image_filename": "HS_12.jpg",
+            "question": "Can the right box fit on the top surface of the left box without exceeding the left box\u2019s surface area?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "HS_13.jpg",
+            "question_index": 119,
+            "image_filename": "HS_13.jpg",
+            "question": "Can the can fit inside the box?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "HS_14.jpg",
+            "question_index": 120,
+            "image_filename": "HS_14.jpg",
+            "question": "Can the perfume fit inside the box?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "HS_15.jpg",
+            "question_index": 121,
+            "image_filename": "HS_15.jpg",
+            "question": "How many cans can fit inside the box?",
+            "answer": 4.0,
+            "answer_type": "float"
+        },
+        {
+            "image_index": "HS_16.jpg",
+            "question_index": 122,
+            "image_filename": "HS_16.jpg",
+            "question": "Can the left bottle fit on the top surface of the right bottle without exceeding its surface area?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "HS_17.jpg",
+            "question_index": 123,
+            "image_filename": "HS_17.jpg",
+            "question": "How many such bottles can be placed on the top surface of the box?",
+            "answer": 3.0,
+            "answer_type": "float"
+        },
+        {
+            "image_index": "HS_18.jpg",
+            "question_index": 124,
+            "image_filename": "HS_18.jpg",
+            "question": "Can the bottle fit inside the box?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "HS_19.jpg",
+            "question_index": 125,
+            "image_filename": "HS_19.jpg",
+            "question": "Can the box fit on the top surface of the iPad without exceeding its surface area?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "HS_20.jpg",
+            "question_index": 126,
+            "image_filename": "HS_20.jpg",
+            "question": "Can the upper object fit on the top surface of the lower object without exceeding its surface area?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_76.jpg",
+            "question_index": 127,
+            "image_filename": "AP_76.jpg",
+            "question": "Can the cylinder object on right fit inside the blue bottle?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_77.jpg",
+            "question_index": 128,
+            "image_filename": "AP_77.jpg",
+            "question": "Can the red box be completely placed inside the container?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_78.jpg",
+            "question_index": 129,
+            "image_filename": "AP_78.jpg",
+            "question": "Can the purple object on right be placed inside the transparent container?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_79.jpg",
+            "question_index": 130,
+            "image_filename": "AP_79.jpg",
+            "question": "Can the blue tiffing box fit inside the container on left?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_80.jpg",
+            "question_index": 131,
+            "image_filename": "AP_80.jpg",
+            "question": "Can the white carton fit inside the container?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_81.jpg",
+            "question_index": 132,
+            "image_filename": "AP_81.jpg",
+            "question": "Can the pink tiffin fit inside the blue tiffin completely?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_82.jpg",
+            "question_index": 133,
+            "image_filename": "AP_82.jpg",
+            "question": "Can the cardboard box on right be completely placed inside the transparent container without any portion remaining outside?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_83.jpg",
+            "question_index": 134,
+            "image_filename": "AP_83.jpg",
+            "question": "How many white spheres in bottom can be placed inside the cardboard box?",
+            "answer": 6.0,
+            "answer_type": "float"
+        },
+        {
+            "image_index": "AP_84.jpg",
+            "question_index": 135,
+            "image_filename": "AP_84.jpg",
+            "question": "Can the white sphere on right be completely placed inside the container on left without any portion remaining outside?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_85.jpg",
+            "question_index": 136,
+            "image_filename": "AP_85.jpg",
+            "question": "Can the box on left be placed inside the cardboard box on right?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_86.jpg",
+            "question_index": 137,
+            "image_filename": "AP_86.jpg",
+            "question": "Can the blue box be placed inside the drawer?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_87.jpg",
+            "question_index": 138,
+            "image_filename": "AP_87.jpg",
+            "question": "Can the tissue box fit inside the container on the left?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_88.jpg",
+            "question_index": 139,
+            "image_filename": "AP_88.jpg",
+            "question": "Is it possible to place the black box on the right side, inside the transparent container on the left side?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_89.jpg",
+            "question_index": 140,
+            "image_filename": "AP_89.jpg",
+            "question": "Can the cylinder bottle on right be placed inside the hollow gap inside the paper roll?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_90.jpg",
+            "question_index": 141,
+            "image_filename": "AP_90.jpg",
+            "question": "Can the brown cookie packet fir inside the transparent container in front?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_91.jpg",
+            "question_index": 142,
+            "image_filename": "AP_91.jpg",
+            "question": "Is it possible to fit the sanitizer bottle inside the orange container?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_92.jpg",
+            "question_index": 143,
+            "image_filename": "AP_92.jpg",
+            "question": "How many such pink tiffin boxes be placed inside the container?",
+            "answer": 6.0,
+            "answer_type": "float"
+        },
+        {
+            "image_index": "AP_93.jpg",
+            "question_index": 144,
+            "image_filename": "AP_93.jpg",
+            "question": "How many blue containers can be placed inside the transparent container?",
+            "answer": 4.0,
+            "answer_type": "float"
+        },
+        {
+            "image_index": "AP_94.jpg",
+            "question_index": 145,
+            "image_filename": "AP_94.jpg",
+            "question": "Can the object on left fit inside the right object?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_95.jpg",
+            "question_index": 146,
+            "image_filename": "AP_95.jpg",
+            "question": "How many orange object on the right be placed inside the transparent container?",
+            "answer": 24.0,
+            "answer_type": "float"
+        },
+        {
+            "image_index": "AP_96.jpg",
+            "question_index": 147,
+            "image_filename": "AP_96.jpg",
+            "question": "Can the red box be placed inside the transparent container?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_97.jpg",
+            "question_index": 148,
+            "image_filename": "AP_97.jpg",
+            "question": "Can the transparent object kept behind the transparent container fit inside the transparent container?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_98.jpg",
+            "question_index": 149,
+            "image_filename": "AP_98.jpg",
+            "question": "How many objects with green lid can be placed on the tray without any portion remaining outside?",
+            "answer": 6.0,
+            "answer_type": "float"
+        },
+        {
+            "image_index": "AP_99.jpg",
+            "question_index": 150,
+            "image_filename": "AP_99.jpg",
+            "question": "Can the green object on right fit inside the container?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_100.jpg",
+            "question_index": 151,
+            "image_filename": "AP_100.jpg",
+            "question": "How many white spheres can be placed inside the cardboard box?",
+            "answer": 5.0,
+            "answer_type": "float"
+        },
+        {
+            "image_index": "AP_101.jpg",
+            "question_index": 152,
+            "image_filename": "AP_101.jpg",
+            "question": "Can cylindrical paper roll be placed inside the box?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_102.jpg",
+            "question_index": 153,
+            "image_filename": "AP_102.jpg",
+            "question": "Can the box on left be placed inside the cardboard box on right?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_103.jpg",
+            "question_index": 154,
+            "image_filename": "AP_103.jpg",
+            "question": "How many black cylinder objects can be plced inside the cardboard box without any portion of the object remaining outise?",
+            "answer": 3.0,
+            "answer_type": "float"
+        },
+        {
+            "image_index": "AP_104.jpg",
+            "question_index": 155,
+            "image_filename": "AP_104.jpg",
+            "question": "Can the object on right be placed inside the orange container?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_105.jpg",
+            "question_index": 156,
+            "image_filename": "AP_105.jpg",
+            "question": "Can the red object on the right fit inside the cylinder on left without changing orientation?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_106.jpg",
+            "question_index": 157,
+            "image_filename": "AP_106.jpg",
+            "question": "Can the tube on right be placed inside the box on left?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_107.jpg",
+            "question_index": 158,
+            "image_filename": "AP_107.jpg",
+            "question": "Can the white box on the right be placed inside the container?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_108.jpg",
+            "question_index": 159,
+            "image_filename": "AP_108.jpg",
+            "question": "Can the black bag be placed inside the container?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_109.jpg",
+            "question_index": 160,
+            "image_filename": "AP_109.jpg",
+            "question": "Can the object on left fit inside the right object?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_110.jpg",
+            "question_index": 161,
+            "image_filename": "AP_110.jpg",
+            "question": "Can the orange object be placed inside the blue tiffin box completely?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_111.jpg",
+            "question_index": 162,
+            "image_filename": "AP_111.jpg",
+            "question": "Is it possible to completely fit the mouse inside the black box?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_112.jpg",
+            "question_index": 163,
+            "image_filename": "AP_112.jpg",
+            "question": "How many cylinder objects present on left can be placed inside the vertical cardboard box?",
+            "answer": 2.0,
+            "answer_type": "float"
+        },
+        {
+            "image_index": "AP_113.jpg",
+            "question_index": 164,
+            "image_filename": "AP_113.jpg",
+            "question": "Can the red object on the right fit inside the red mug on left?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_114.jpg",
+            "question_index": 165,
+            "image_filename": "AP_114.jpg",
+            "question": "Can the white bottle fit inside the orange container?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_115.jpg",
+            "question_index": 166,
+            "image_filename": "AP_115.jpg",
+            "question": "Is it possible to fit the bottle inside the hollow cylinder of paper towel?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_116.jpg",
+            "question_index": 167,
+            "image_filename": "AP_116.jpg",
+            "question": "Can the steel vessel fit inside the glass container?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_117.jpg",
+            "question_index": 168,
+            "image_filename": "AP_117.jpg",
+            "question": "Is it possible to place the plate inside the container without any portion of the object remaining outise?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_118.jpg",
+            "question_index": 169,
+            "image_filename": "AP_118.jpg",
+            "question": "Is it possible to place the plate inside the container without any portion of the object remaining outise?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_119.jpg",
+            "question_index": 170,
+            "image_filename": "AP_119.jpg",
+            "question": "Can the cuboid shaped object on left be placed inside the glass cup on right?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_120.jpg",
+            "question_index": 171,
+            "image_filename": "AP_120.jpg",
+            "question": "Can the plate fit inside the container?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_121.jpg",
+            "question_index": 172,
+            "image_filename": "AP_121.jpg",
+            "question": "Can the steel instrument on right fit inside the glass container?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_122.jpg",
+            "question_index": 173,
+            "image_filename": "AP_122.jpg",
+            "question": "Can the green cylinder object right be placed inside the glass container completely?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_123.jpg",
+            "question_index": 174,
+            "image_filename": "AP_123.jpg",
+            "question": "Can the plate fit inside the container?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_124.jpg",
+            "question_index": 175,
+            "image_filename": "AP_124.jpg",
+            "question": "Can the bag fir inside the blue cardboard box?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_125.jpg",
+            "question_index": 176,
+            "image_filename": "AP_125.jpg",
+            "question": "Is it possible to fit the black container at the bottom inside the grey container?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_126.jpg",
+            "question_index": 177,
+            "image_filename": "AP_126.jpg",
+            "question": "Is it possible to place the cylinderical object on right with black lid inside the cylinderical object on left with brown lid?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_127.jpg",
+            "question_index": 178,
+            "image_filename": "AP_127.jpg",
+            "question": "Can the object on right with green lid be placed inside the cylinderical object on left with brown lid?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_128.jpg",
+            "question_index": 179,
+            "image_filename": "AP_128.jpg",
+            "question": "Is it possible to fit the white object at the bottom inside the grey container?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_129.jpg",
+            "question_index": 180,
+            "image_filename": "AP_129.jpg",
+            "question": "Can the silver laptop fit inside the cardboad box?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_130.jpg",
+            "question_index": 181,
+            "image_filename": "AP_130.jpg",
+            "question": "Can the container on right with blue lid fit inside the cup on left?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_131.jpg",
+            "question_index": 182,
+            "image_filename": "AP_131.jpg",
+            "question": "Can the cylinder object on the left of paper towel fit inside the hollow cylinder of paper towel?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_132.jpg",
+            "question_index": 183,
+            "image_filename": "AP_132.jpg",
+            "question": "Is it possible to fit the white object at the bottom inside the grey container?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AP_133.jpg",
+            "question_index": 184,
+            "image_filename": "AP_133.jpg",
+            "question": "Can the blue box fit inside the cylinder jar on left?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AT_26.jpg",
+            "question_index": 185,
+            "image_filename": "AT_26.jpg",
+            "question": "Will this toothbrush fit in the box without the brush head?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AT_27.jpg",
+            "question_index": 186,
+            "image_filename": "AT_27.jpg",
+            "question": "Will the red coffee cup stack inside the stack of cups?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AT_28.jpg",
+            "question_index": 187,
+            "image_filename": "AT_28.jpg",
+            "question": "Will the card fit in the wallet?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AT_29.jpg",
+            "question_index": 188,
+            "image_filename": "AT_29.jpg",
+            "question": "How many boxes of same dimension can be fit in the drawer?",
+            "answer": 4.0,
+            "answer_type": "float"
+        },
+        {
+            "image_index": "AT_30.jpg",
+            "question_index": 189,
+            "image_filename": "AT_30.jpg",
+            "question": "Can this laptop fit in the box?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AT_31.jpg",
+            "question_index": 190,
+            "image_filename": "AT_31.jpg",
+            "question": "Can the wallet fit in the black box?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AT_32.jpg",
+            "question_index": 191,
+            "image_filename": "AT_32.jpg",
+            "question": "Will the liquid bottle fit in the box?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AT_33.jpg",
+            "question_index": 192,
+            "image_filename": "AT_33.jpg",
+            "question": "Can the small white box fit in the large white box?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AT_34.jpg",
+            "question_index": 193,
+            "image_filename": "AT_34.jpg",
+            "question": "How many bottles can the box hold?",
+            "answer": 12.0,
+            "answer_type": "float"
+        },
+        {
+            "image_index": "AT_35.jpg",
+            "question_index": 194,
+            "image_filename": "AT_35.jpg",
+            "question": "Will the screen protector fit on the screen of laptop?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AT_36.jpg",
+            "question_index": 195,
+            "image_filename": "AT_36.jpg",
+            "question": "Can the first aid box fit in drawer?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AT_37.jpg",
+            "question_index": 196,
+            "image_filename": "AT_37.jpg",
+            "question": "Can this card fit in the box?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AT_38.jpg",
+            "question_index": 197,
+            "image_filename": "AT_38.jpg",
+            "question": "can this pen fit perfectly in the box?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AT_39.jpg",
+            "question_index": 198,
+            "image_filename": "AT_39.jpg",
+            "question": "Can this tablet fit in the box?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "AT_40.jpg",
+            "question_index": 199,
+            "image_filename": "AT_40.jpg",
+            "question": "Can this tablet fit in the cover perfectly?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "HS_21.jpg",
+            "question_index": 200,
+            "image_filename": "HS_21.jpg",
+            "question": "Can the cattle fit on the top surface of the box without going beyond its surface area?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "HS_22.jpg",
+            "question_index": 201,
+            "image_filename": "HS_22.jpg",
+            "question": "Can the right box fit on the top surface of the left box without going beyond its surface area?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "HS_23.jpg",
+            "question_index": 202,
+            "image_filename": "HS_23.jpg",
+            "question": "Can the right box fit on the top surface of the weighing scale without going beyond its surface area?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "HS_24.jpg",
+            "question_index": 203,
+            "image_filename": "HS_24.jpg",
+            "question": "Can the left box fit on the top surface of the right box without going beyond its surface area?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "HS_25.jpg",
+            "question_index": 204,
+            "image_filename": "HS_25.jpg",
+            "question": "Can the right bottle be kept upright in the box?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "HS_26.jpg",
+            "question_index": 205,
+            "image_filename": "HS_26.jpg",
+            "question": "Can the glass accommodate all the water from the bottle?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "HS_27.jpg",
+            "question_index": 206,
+            "image_filename": "HS_27.jpg",
+            "question": "Can the right box fit on the top surface of the left box without going beyond its surface area?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "HS_28.jpg",
+            "question_index": 207,
+            "image_filename": "HS_28.jpg",
+            "question": "How many right boxes can fit on the top surface area of the left box without going beyond its surface area?",
+            "answer": 2.0,
+            "answer_type": "float"
+        },
+        {
+            "image_index": "HS_29.jpg",
+            "question_index": 208,
+            "image_filename": "HS_29.jpg",
+            "question": "Can the left box fit on the top surface of the right box without going beyond its surface area?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "HS_30.jpg",
+            "question_index": 209,
+            "image_filename": "HS_30.jpg",
+            "question": "How many bottles can be kept on the top surface area of the left box without going beyond its surface area?",
+            "answer": 2.0,
+            "answer_type": "float"
+        },
+        {
+            "image_index": "HS_31.jpg",
+            "question_index": 210,
+            "image_filename": "HS_31.jpg",
+            "question": "Can the crocs fit on the top surface of the weighing scale without going beyond its surface area?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "HS_32.jpg",
+            "question_index": 211,
+            "image_filename": "HS_32.jpg",
+            "question": "How many small red boxes can be kept inside the big box?",
+            "answer": 12.0,
+            "answer_type": "float"
+        },
+        {
+            "image_index": "HS_33.jpg",
+            "question_index": 212,
+            "image_filename": "HS_33.jpg",
+            "question": "Can the bottle fit into the box?",
+            "answer": "no",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "HS_34.jpg",
+            "question_index": 213,
+            "image_filename": "HS_34.jpg",
+            "question": "How many noodle cups can be kept in the box?",
+            "answer": 6.0,
+            "answer_type": "float"
+        },
+        {
+            "image_index": "HS_35.jpg",
+            "question_index": 214,
+            "image_filename": "HS_35.jpg",
+            "question": "Can the right bottle fit inside the left bottle?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "HS_36.jpg",
+            "question_index": 215,
+            "image_filename": "HS_36.jpg",
+            "question": "Can the bottle be kept on the top surface area of the weighing scale without going beyond its surface area?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "HS_37.jpg",
+            "question_index": 216,
+            "image_filename": "HS_37.jpg",
+            "question": "How many small boxes can be kept on the top surface of the big box without going beyond its surface area?",
+            "answer": 2.0,
+            "answer_type": "float"
+        },
+        {
+            "image_index": "HS_38.jpg",
+            "question_index": 217,
+            "image_filename": "HS_38.jpg",
+            "question": "Can the tube pass through the opening of the bottle?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "HS_39.jpg",
+            "question_index": 218,
+            "image_filename": "HS_39.jpg",
+            "question": "Can the vase fit on the top surface of the noodle cup?",
+            "answer": "yes",
+            "answer_type": "str"
+        },
+        {
+            "image_index": "HS_40.jpg",
+            "question_index": 219,
+            "image_filename": "HS_40.jpg",
+            "question": "Can the vase fit on the top surface of the bottle?",
+            "answer": "no",
+            "answer_type": "str"
+        }
+    ]
+}
