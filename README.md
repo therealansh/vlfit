@@ -19,7 +19,7 @@ Installation & Benchmarking
 
    ```bash
    python evaluate.py
-     --model anthropic/claude-3-5-sonnet-20241022
+     --model anthropic/claude-opus-4.5
    ```
 
 VADAR
